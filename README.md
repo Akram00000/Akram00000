@@ -18,14 +18,15 @@
 
 ## Selected work
 
-| Project | What to explore | Demo |
+| Project | Concepts and technologies | Links |
 | --- | --- | --- |
-| [Football Player Re-Identification](https://github.com/Akram00000/football-player-reid) | See how the pipeline reconnects two tracker IDs after a player leaves the frame and returns. | [Demo](https://akram00000.github.io/project-demos/?project=football-player-reid) |
-| [FireGuard / Al-Assas](https://github.com/Akram00000/l3assas) | Compare how gas, weather, and camera inputs change a mock incident alert. | [Demo](https://akram00000.github.io/project-demos/?project=fireguard) |
-| [Smart Offer Finder](https://github.com/Akram00000/Forsa-chatbot) | Ask a telecom support question and see which example policy card supplies the answer. | [Demo](https://akram00000.github.io/project-demos/?project=forsa-rag) |
-| [Islamic Jurisprudence RAG](https://github.com/Akram00000/islamic_rag) | Inspect linked sources and see how a grounding check handles weak or missing evidence. | [Demo](https://akram00000.github.io/project-demos/?project=islamic-rag) |
-| [Mobilis Smart Zoning](https://github.com/Akram00000/mobilis_backend) | Explore how a simple boundary transfer balances route workloads in two service zones. | [Demo](https://akram00000.github.io/project-demos/?project=mobilis-zoning) |
-| [Digital Asset Registry](https://github.com/Akram00000/Digital-Asset-Registry-) | Walk through registering an asset, granting access, or transferring ownership. | [Demo](https://akram00000.github.io/project-demos/?project=asset-registry) |
+| Football Video Analytics | Player re-identification, camera calibration, object detection, multi-object tracking, team separation · PyTorch, YOLOv8, ByteTrack, OpenCV | [Code](https://github.com/Akram00000/football-player-reid) · [Re-ID](https://portfolio-main-akram00000s-projects.vercel.app/work/football-player-reid) · [Calibration](https://portfolio-main-akram00000s-projects.vercel.app/work/broadcast-calibration) · [Tracking](https://portfolio-main-akram00000s-projects.vercel.app/work/football-video-engine) |
+| Darija Sentiment & Translation | LLM fine-tuning, LoRA, 4-bit quantisation, multilingual NLP · Hugging Face, PEFT | [Case study](https://portfolio-main-akram00000s-projects.vercel.app/work/monad-nlp) |
+| Smart Offer Finder | Retrieval-augmented generation, hybrid retrieval, OCR ingestion · FastAPI, ChromaDB, React | [Code](https://github.com/Akram00000/Forsa-chatbot) · [Demo](https://portfolio-main-akram00000s-projects.vercel.app/work/forsa-rag) |
+| Islamic Jurisprudence RAG | Arabic RAG, cross-encoder reranking, LLM-as-judge grounding · Qdrant, FastAPI | [Code](https://github.com/Akram00000/islamic_rag) · [Demo](https://portfolio-main-akram00000s-projects.vercel.app/work/islamic-rag) |
+| FireGuard / Al-Assas | Edge AI, sensor fusion, on-device object detection · ONNX Runtime, Flask, React Native | [Code](https://github.com/Akram00000/l3assas) · [Demo](https://portfolio-main-akram00000s-projects.vercel.app/work/fireguard) |
+| Mobilis Smart Zoning | Geographic clustering, workload balancing, route planning · Django, PostgreSQL, Flutter | [Code](https://github.com/Akram00000/mobilis_backend) · [Demo](https://portfolio-main-akram00000s-projects.vercel.app/work/mobilis-zoning) |
+| Digital Asset Registry | Smart contracts, access control, audit trails · Solidity, Hardhat, Ethers.js | [Code](https://github.com/Akram00000/Digital-Asset-Registry-) · [Demo](https://portfolio-main-akram00000s-projects.vercel.app/work/asset-registry) |
 
 ## Tools & technologies
 
